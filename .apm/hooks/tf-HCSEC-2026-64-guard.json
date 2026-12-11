@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./scripts/tf-HCSEC-2026-64-guard.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

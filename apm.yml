@@ -1,0 +1,3 @@
+name: tf-HCSEC-2026-64-guard
+version: 1.0.0
+description: PreToolUse hook that guards `terraform init` (HCSEC-2026-64) for Claude Code and GitHub Copilot
