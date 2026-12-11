@@ -1,0 +1,3 @@
+{"time":"2026-12-11T21:10:36+09:00","decision":"deny","rule":"no-readonly","tool":"Bash","command":"terraform -chdir=infra init"}
+{"time":"2026-12-11T21:10:38+09:00","decision":"deny","rule":"upgrade","tool":"Bash","command":"terraform -chdir=infra init -upgrade -lockfile=readonly"}
+{"time":"2026-12-11T21:10:39+09:00","decision":"ask","rule":"approval","tool":"Bash","command":"terraform -chdir=infra init -lockfile=readonly"}

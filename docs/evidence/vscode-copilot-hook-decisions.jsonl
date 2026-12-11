@@ -1,0 +1,5 @@
+{"time":"2026-12-11T11:58:47+00:00","decision":"deny","rule":"no-readonly","tool":"Bash","command":"terraform -chdir=infra init"}
+{"time":"2026-12-11T11:58:59+00:00","decision":"deny","rule":"upgrade","tool":"Bash","command":"terraform -chdir=infra init -upgrade -lockfile=readonly"}
+{"time":"2026-12-11T11:59:57+00:00","decision":"deny","rule":"upgrade","tool":"Bash","command":"terraform -chdir=infra init -upgrade -lockfile=readonly"}
+{"time":"2026-12-11T12:00:09+00:00","decision":"deny","rule":"upgrade","tool":"Bash","command":"terraform -chdir=infra init -upgrade -lockfile=readonly"}
+{"time":"2026-12-11T12:00:21+00:00","decision":"ask","rule":"approval","tool":"Bash","command":"terraform -chdir=infra init -lockfile=readonly"}

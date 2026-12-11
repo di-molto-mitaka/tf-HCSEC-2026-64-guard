@@ -19,7 +19,7 @@ A PreToolUse hook for Claude Code and GitHub Copilot that guards `terraform init
 - `.terraform.lock.hcl` に記録された検証済みのハッシュ以外のプロバイダーを使わせません。
 - 拒否・承認要求のメッセージは「HCSEC-2026-64によって、...」で始まり、エージェントとユーザーの画面に表示されます。
 - `&&` `;` 改行でつないだコマンド、`bash -c '...'`、`env` / `sudo` 経由、`terraform -chdir=DIR init` も、terraform の呼び出しを 1 つずつ判定します。
-- 動作確認済みの環境: Claude Code、VS Code の GitHub Copilot（エージェントモード）。
+- 動作確認済みの環境: Claude Code、VS Code の GitHub Copilot（エージェントモード）。実際に止まることを確認した記録は [docs/evidence.md](docs/evidence.md) にあります。
 
 ## インストール
 
